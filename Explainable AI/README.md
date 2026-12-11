@@ -113,19 +113,10 @@ We systematically analyze confusion matrices to identify patterns in model error
 ### Prerequisites
 *   Python 3.8+
 *   TensorFlow 2.x
-*   See equirements.txt for full list.
+*   See 
+equirements.txt for full list.
 
-### Installation
 
-1.  **Clone the repository:**
-    `ash
-    git clone https://github.com/yourusername/xai-research-framework.git
-    cd xai-research-framework
-    ``n
-2.  **Install dependencies:**
-    `ash
-    pip install -r requirements.txt
-    ``n
 ### Usage
 
 Run the main application to access the interactive research console:
